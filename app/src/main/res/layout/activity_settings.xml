@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="30dp">
+
+            <ImageButton
+                android:id="@+id/backButton"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/back_button_bg"
+                android:src="@drawable/ic_arrow_back"
+                android:contentDescription="Quay lại" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="⚙️ Tùy Chỉnh Hạt"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:gravity="center" />
+
+            <View
+                android:layout_width="48dp"
+                android:layout_height="48dp" />
+
+        </LinearLayout>
+
+        <!-- Particle Count -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/setting_item_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔹 Số Lượng Hạt"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#00FFFF" />
+
+            <TextView
+                android:id="@+id/particleCountText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="4096 hạt"
+                android:textSize="14sp"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="4dp" />
+
+            <SeekBar
+                android:id="@+id/particleCountSlider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                style="@style/CustomSeekBar" />
+
+        </LinearLayout>
+
+        <!-- Point Size -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/setting_item_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="⭐ Kích Thước Điểm"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#00FFFF" />
+
+            <TextView
+                android:id="@+id/pointSizeText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="6"
+                android:textSize="14sp"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="4dp" />
+
+            <SeekBar
+                android:id="@+id/pointSizeSlider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                style="@style/CustomSeekBar" />
+
+        </LinearLayout>
+
+        <!-- Color Speed -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/setting_item_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🌈 Tốc Độ Đổi Màu"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#00FFFF" />
+
+            <TextView
+                android:id="@+id/colorSpeedText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="80"
+                android:textSize="14sp"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="4dp" />
+
+            <SeekBar
+                android:id="@+id/colorSpeedSlider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                style="@style/CustomSeekBar" />
+
+        </LinearLayout>
+
+        <!-- Morph Speed -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/setting_item_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="⚡ Tốc Độ Biến Hình"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#00FFFF" />
+
+            <TextView
+                android:id="@+id/morphSpeedText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="4s"
+                android:textSize="14sp"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="4dp" />
+
+            <SeekBar
+                android:id="@+id/morphSpeedSlider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                style="@style/CustomSeekBar" />
+
+        </LinearLayout>
+
+        <!-- Auto Morph Switch -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/setting_item_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🔄 Tự Động Biến Hình"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#00FFFF" />
+
+            <Switch
+                android:id="@+id/autoMorphSwitch"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true" />
+
+        </LinearLayout>
+
+        <!-- Background Color -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/setting_item_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🎨 Màu Nền"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#00FFFF"
+                android:layout_marginBottom="8dp" />
+
+            <Spinner
+                android:id="@+id/backgroundColorSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/spinner_bg" />
+
+        </LinearLayout>
+
+        <!-- Fixed Shape -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/setting_item_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📐 Hình Dạng Cố Định"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#00FFFF"
+                android:layout_marginBottom="8dp" />
+
+            <Spinner
+                android:id="@+id/shapeSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/spinner_bg" />
+
+        </LinearLayout>
+
+        <!-- Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/resetButton"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:text="🔄 Khôi Phục"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:background="@drawable/reset_button_bg" />
+
+            <Button
+                android:id="@+id/applyButton"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:text="✅ Áp Dụng"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:background="@drawable/apply_button_bg" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
